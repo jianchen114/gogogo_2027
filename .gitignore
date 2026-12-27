@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+xgo-venv/
+xgovenv/
+
+# 编辑器 / 系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 日志和本地配置
+*.log
+logs/
+!.gitkeep
+.env
+.env.*
+secrets.*
+
+# 采集和录制的大文件
+*.bag
+*.mp4
+*.avi
+*.mov
+recordings/
+captures/
+
+# 模型权重（需要时用 Git LFS 或下载脚本管理）
+*.engine
+*.onnx
+*.pt
+*.pth
+*.tflite
+*.weights
+
+# 构建和缓存
+build/
+dist/
+.cache/
